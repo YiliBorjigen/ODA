@@ -685,7 +685,7 @@ class tracker_window():
         self.vmax_possible = self.vmax
         # self.figure = plt.figure(1, figsize=(
         #     figsize[0]+1, figsize[1]+2), dpi=90)
-        self.figure = plt.figure(1, figsize=(fig_width, fig_height), dpi=90)
+        self.figure = plt.figure(figsize=(fig_width, fig_height), dpi=90)
         # xmarg, ymarg = .2, .1
         # fig_left, fig_bottom, fig_width, fig_height = .15, .1, .75, .85
         fig_left, fig_bottom, fig_width, fig_height = .1, .1, .75, .8
