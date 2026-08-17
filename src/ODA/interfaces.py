@@ -854,7 +854,6 @@ class StackFilter():
                 break
             except:
                 pass
-        breakpoint()
         width, height = first_img.shape
         # self.imgs = np.zeros((len(self.fns), width, height), dtype=first_img.dtype)
         # use a memmap to store the stack of images
